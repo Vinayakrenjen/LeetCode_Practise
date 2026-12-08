@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0054-spiral-matrix](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0054-spiral-matrix/) | Medium |
 | [0055-jump-game](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0055-jump-game/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0063-unique-paths-ii/) | Medium |
+| [0064-minimum-path-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0064-minimum-path-sum/) | Medium |
 | [0066-plus-one](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0078-subsets/) | Medium |
@@ -137,6 +138,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0062-unique-paths/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0063-unique-paths-ii/) | Medium |
+| [0064-minimum-path-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0070-climbing-stairs/) | Easy |
 | [0118-pascals-triangle](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0119-pascals-triangle-ii/) | Easy |
@@ -156,6 +158,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0048-rotate-image](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0054-spiral-matrix/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0063-unique-paths-ii/) | Medium |
+| [0064-minimum-path-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0064-minimum-path-sum/) | Medium |
 | [0200-number-of-islands](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0542-01-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0994-rotting-oranges/) | Medium |
