@@ -55,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0931-minimum-falling-path-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0994-rotting-oranges](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1049-last-stone-weight-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1049-last-stone-weight-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1463-cherry-pickup-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1463-cherry-pickup-ii/) | Hard |
@@ -157,6 +158,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0907-sum-of-subarray-minimums](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [1049-last-stone-weight-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1049-last-stone-weight-ii/) | Medium |
 | [1463-cherry-pickup-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 ## Matrix
@@ -383,8 +385,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [1049-last-stone-weight-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [1049-last-stone-weight-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1049-last-stone-weight-ii/) | Medium |
 <!---LeetCode Topics End-->
