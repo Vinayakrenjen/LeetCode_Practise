@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0209-minimum-size-subarray-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0213-house-robber-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0213-house-robber-ii/) | Medium |
 | [0229-majority-element-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0229-majority-element-ii/) | Medium |
+| [0322-coin-change](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0322-coin-change/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0455-assign-cookies](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0455-assign-cookies/) | Easy |
@@ -152,6 +153,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0198-house-robber](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0213-house-robber-ii/) | Medium |
+| [0322-coin-change](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0322-coin-change/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0542-01-matrix](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0542-01-matrix/) | Medium |
@@ -291,6 +293,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0112-path-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0200-number-of-islands/) | Medium |
+| [0322-coin-change](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0322-coin-change/) | Medium |
 | [0542-01-matrix](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0785-is-graph-bipartite/) | Medium |
@@ -384,6 +387,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## 0-1 Knapsack
@@ -391,4 +395,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/1049-last-stone-weight-ii/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Vinayakrenjen/LeetCode_Practise/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
